@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Угадай число</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="trainer-container">
+        <h1 class="example">Мини-игра: Угадай число</h1>
+
+        <button class="btn btn-primary" onclick="newGame()">Начать новую игру</button>
+
+        <input id="num" type="number" class="answer-input" placeholder="Введите число">
+        <button class="btn btn-secondary" onclick="guess()">Угадать</button>
+
+        <div id="result" class="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
